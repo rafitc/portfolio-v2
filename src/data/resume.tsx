@@ -7,25 +7,33 @@ export const DATA = {
   url: "https://rafirasheed.co",
   location: "Kerala, IN",
   locationLink: "https://www.google.com/maps/place/kerala",
-  description: "I love to build solutions using codes and wires.",
+  description: "I build solutions with code and wires.",
   summary:
-    "I'm a passionate software engineer with 3+ Years of Experience. Graduated from CUSAT and currently working as a Software engineer at Bhive Workspace. ",
+    "I'm a passionate software engineer with 4+ Years of Experience. Graduated from CUSAT and currently working as an SDE-2 at Appmaker. ",
   avatarUrl: "/me.png",
-  skills: [
-    "Python",
-    "Node.js",
-    "Go",
-    "Postgres",
-    "Docker",
-    "C++",
-    "Bash",
-    "Linux",
-    "IoT",
-    "Arduino",
-    "Raspberry Pi",
-    "freeRTOS",
-    "ESP-IDF",
-    "GCP",
+  skillGroups: [
+    {
+      designator: "U1",
+      label: "Code",
+      items: ["Python", "Go", "TypeScript", "Node.js", "React", "C++", "Bash"],
+    },
+    {
+      designator: "U2",
+      label: "Cloud & Data",
+      items: [
+        "Postgres",
+        "MySQL",
+        "Docker",
+        "Linux",
+        "GCP",
+        "Cloudflare Workers",
+      ],
+    },
+    {
+      designator: "U3",
+      label: "Hardware",
+      items: ["IoT", "Arduino", "Raspberry Pi", "freeRTOS", "ESP-IDF"],
+    },
   ],
   navbar: [
     { href: "/", icon: HomeIcon, label: "Home" },
@@ -68,6 +76,20 @@ export const DATA = {
 
   work: [
     {
+      company: "Appmaker",
+      href: "https://appmaker.xyz",
+      badges: [],
+      location: "Kerala, IN",
+      title: "SDE-2",
+      logoUrl: "/appmaker.png",
+      start: "October 2026",
+      end: "Present",
+      description:
+        "Working as an SDE-2 at Appmaker, a no-code platform that helps Shopify brands launch and grow their own native \
+        mobile apps. I work across the platform's backend services, internal tools and cloud infrastructure, building \
+        reliable, secure systems that help merchants and the support team move faster.",
+    },
+    {
       company: "Bhive Workspace",
       href: "",
       badges: [],
@@ -75,7 +97,7 @@ export const DATA = {
       title: "Backend Engineer",
       logoUrl: "/bhive.png",
       start: "March 2025",
-      end: "Present",
+      end: "October 2026",
       description:
         "joined as a Backend Engineer at Bhive Workspace, a leading coworking space provider in India.",
     },
@@ -115,6 +137,14 @@ export const DATA = {
   ],
   education: [
     {
+      school: "School of Management Studies, CUSAT",
+      href: "https://cusat.ac.in",
+      degree: "Executive MBA",
+      logoUrl: "/cusat-logo.png",
+      start: "2026",
+      end: "2028",
+    },
+    {
       school: "CUSAT",
       href: "https://cusat.ac.in",
       degree: "B.Tech in Electronics and Communication",
@@ -126,6 +156,7 @@ export const DATA = {
   projects: [
     {
       title: "Diary Writer",
+      kind: "software",
       href: "https://github.com/rafitc/diary-writer",
       active: true,
       description: "Log your daily activities quickly and effortlessly.",
@@ -155,6 +186,7 @@ export const DATA = {
     },
     {
       title: "Lamhat",
+      kind: "software",
       href: "https://github.com/rafitc/lamhat",
       active: true,
       description: "Turn any digital devices into photo frame.",
@@ -176,6 +208,7 @@ export const DATA = {
     },
     {
       title: "Prate",
+      kind: "software",
       href: "https://github.com/rafitc/prate",
       active: true,
       description:
@@ -193,6 +226,7 @@ export const DATA = {
     },
     {
       title: "Automated Dino game using arduino",
+      kind: "hardware",
       href: "https://makergram.com/blog/automated-dino-game-using-arduino/",
       active: true,
       description: "Simple fun project to automate Chrome Dino game .",
@@ -214,6 +248,7 @@ export const DATA = {
     },
     {
       title: "Figma Co-Pilot",
+      kind: "software",
       href: "https://github.com/rafitc/figma-copilot/",
       active: true,
       description:
@@ -231,6 +266,7 @@ export const DATA = {
     },
     {
       title: "Minnal-Murali",
+      kind: "software",
       href: "https://github.com/rafitc/Minnal-Murali",
       active: true,
       description:
@@ -248,6 +284,7 @@ export const DATA = {
     },
     {
       title: "Tremor Therapy",
+      kind: "hardware",
       href: "https://github.com/rafitc/Tremor-Therapy",
       active: true,
       description:
@@ -265,6 +302,7 @@ export const DATA = {
     },
     {
       title: "Barish",
+      kind: "hardware",
       href: "https://github.com/rafitc/barish",
       active: true,
       description:

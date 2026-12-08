@@ -7,6 +7,7 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import { cn } from "@/lib/utils";
+import { CodeIcon, CpuIcon } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import Markdown from "react-markdown";
@@ -26,6 +27,7 @@ interface Props {
     href: string;
   }[];
   className?: string;
+  kind?: "hardware" | "software";
 }
 
 export function ProjectCard({
@@ -39,11 +41,13 @@ export function ProjectCard({
   video,
   links,
   className,
+  kind,
 }: Props) {
+  const KindIcon = kind === "hardware" ? CpuIcon : CodeIcon;
   return (
     <Card
       className={
-        "flex flex-col overflow-hidden border hover:shadow-lg transition-all duration-300 ease-out h-full"
+        "group relative flex h-full flex-col overflow-hidden border bg-card/90 transition-all duration-300 ease-out hover:-translate-y-0.5 hover:border-trace/60 hover:shadow-[0_8px_30px_-12px_hsl(var(--trace)/0.45)]"
       }
     >
       <Link
@@ -72,7 +76,15 @@ export function ProjectCard({
       </Link>
       <CardHeader className="px-2">
         <div className="space-y-1">
-          <CardTitle className="mt-1 text-base">{title}</CardTitle>
+          {kind && (
+            <div className="flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-wider text-trace">
+              <KindIcon className="size-3" />
+              {kind}
+            </div>
+          )}
+          <CardTitle className="mt-1 text-base transition-colors group-hover:text-trace">
+            {title}
+          </CardTitle>
           <time className="font-sans text-xs">{dates}</time>
           <div className="hidden font-sans text-xs underline print:visible">
             {link?.replace("https://", "").replace("www.", "").replace("/", "")}
