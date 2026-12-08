@@ -21,9 +21,12 @@ const config = {
     extend: {
       fontFamily: {
         sans: ["var(--font-sans)", ...fontFamily.sans],
+        mono: ["var(--font-mono)", ...fontFamily.mono],
       },
       colors: {
         border: "hsl(var(--border))",
+        trace: "hsl(var(--trace))",
+        led: "hsl(var(--led))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",
         background: "hsl(var(--background))",
@@ -71,10 +74,20 @@ const config = {
           from: { height: "var(--radix-accordion-content-height)" },
           to: { height: "0" },
         },
+        "led-blink": {
+          "0%, 55%": { opacity: "1" },
+          "60%, 95%": { opacity: "0.15" },
+        },
+        "led-pulse": {
+          "0%, 100%": { boxShadow: "0 0 4px 1px hsl(var(--led) / 0.6)" },
+          "50%": { boxShadow: "0 0 12px 4px hsl(var(--led) / 0.35)" },
+        },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
+        "led-blink": "led-blink 1.6s steps(1, end) infinite",
+        "led-pulse": "led-pulse 2.4s ease-in-out infinite",
       },
     },
   },
